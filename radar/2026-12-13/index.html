@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="radar-edition" content="2026-12-13"><meta name="robots" content="noindex">
+<title>每日科研论文雷达 · 2026-12-13</title><style>
+:root {color-scheme:light dark; --ink:#172634; --muted:#526474; --bg:#f4f6f7; --card:#fff;
+ --line:#d5dfe5; --accent:#12645b; --tint:#e7f2ef}
+@media(prefers-color-scheme:dark) {:root {--ink:#e7edf0; --muted:#b0bec9; --bg:#131c23; --card:#1c2933;
+ --line:#354b59; --accent:#8be0ce; --tint:#223e40}}
+* {box-sizing:border-box} body {margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main {max-width:920px;margin:auto;padding:clamp(16px,5vw,46px)} a {color:var(--accent)}
+header {border-bottom:1px solid var(--line);padding-bottom:18px} h1 {font-size:clamp(1.7rem,5vw,2.5rem);margin:.15em 0}
+header p, .meta {color:var(--muted);margin:7px 0} h2 {margin-top:1.55em;font-size:1.24rem}
+article {background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(13px,3vw,23px);
+ margin:12px 0;scroll-margin-top:12px;overflow-wrap:anywhere} h3 {margin:.3em 0;font-size:1.12rem;line-height:1.4}
+article p {margin:.5em 0 .85em} details {margin:10px 0} summary {color:var(--accent);cursor:pointer} dl {margin:.5em 0}
+dt {font-weight:650} dd {margin:0 0 .7em} button,select {font:inherit;color:var(--ink);background:var(--card);
+ border:1px solid var(--line);border-radius:8px;padding:6px 11px} button {cursor:pointer} button[aria-pressed=true] {
+ border-color:var(--accent);color:var(--accent);background:var(--tint);font-weight:700} button:disabled {opacity:.55}
+form {display:flex;align-items:center;gap:7px;flex-wrap:wrap} .saved {color:var(--muted);font-size:.87em}
+.badge {font-size:.82rem;color:var(--accent);background:var(--tint);border-radius:5px;padding:2px 6px}
+
+.takeaway {padding:.6em .8em;border-left:3px solid var(--accent);background:var(--tint);border-radius:0 6px 6px 0}
+.feedback {margin-top:16px} textarea {width:100%;margin:7px 0;padding:7px;font:inherit;box-sizing:border-box;resize:vertical}
+</style></head><body><main><header><nav><a href="/radar/">← 日报目录</a></nav><h1>每日科研论文雷达</h1>
+<p>2026-12-13 · 2 篇 · 全文解读优先</p>
+<details class="feedback"><summary>导出我的反馈</summary>
+<p>评价先保存在当前浏览器。想让论文雷达学习你的偏好，请复制反馈，粘贴到你和 Hermes 的 Telegram 对话。重新点已选按钮可以取消。</p>
+<textarea id="feedback" readonly rows="3" aria-label="反馈文本"></textarea>
+<button type="button" id="copy-votes">复制反馈</button> <span id="feedback-status" class="saved" role="status"></span></details>
+</header><section><h2>全文解读 · 2 篇</h2><article data-paper="https://pubmed.ncbi.nlm.nih.gov/43178384/" data-number="1"><div class="meta">#1 · 其他视觉方法 · <span class="badge">已读全文</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/43178384/" target="_blank" rel="noopener noreferrer">LEAF: lite efficient angiography framework for OCTA segmentation with large-scale vision models.</a></h3><p>警告：所提供的原始文本并非《LEAF》（OCTA血管造影分割），而是多模态医学图像分割模型MedSAM的全文；原文未包含LEAF的任何方法或实验证据，无法完成对LEAF的有效解读。</p><p class="takeaway"><strong>Key takeaway：</strong>所给全文为MedSAM而非LEAF，且MedSAM明确指出边界框提示难以处理血管等分支结构，与LEAF的血管分割主题完全不同，需重新核对并抓取LEAF原论文。</p><details><summary>展开解读</summary><dl><dt>动机</dt><dd>【原文不匹配，未见LEAF原文】按实际提供的MedSAM文本，其动机是现有医学图像分割模型多为任务特定、泛化差，而自然图像基础模型SAM在弱边界、低对比度医学目标上表现不佳。</dd><dt>方法</dt><dd>【原文不匹配，未见LEAF原文】实际文本描述的MedSAM沿用SAM架构（ViT-Base图像编码器、固定提示编码器、轻量掩码解码器），输入1024×1024×3医学图像与边界框提示，输出分割掩码，以BCE+Dice无权和在1,570,263对10模态医学图像-掩码数据上微调。</dd><dt>结论与证据</dt><dd>【原文不匹配，未见LEAF原文】实际文本中MedSAM在86项内部验证和60项外部验证任务上整体优于SAM及各模态专用nnU-Net、DeepLabV3+，并在10例肾上腺肿瘤CT（733切片）人工标注实验中将两位专家耗时分别减少82.37%与82.95%。</dd><dt>局限</dt><dd>核心证据边界在于文本与标题严重错配：全文实际为MedSAM论文，完全不包含LEAF、血管造影或OCTA分割的任何方法、消融与实验数据；且MedSAM自身在数据清洗阶段排除了分支结构，并承认难以分割血管样分支目标。</dd></dl></details><div><button type="button" data-vote="pick" aria-pressed="false">喜欢</button> <button type="button" data-vote="neutral" aria-pressed="false">无感</button> <button type="button" data-vote="exclude" aria-pressed="false">不喜欢</button> <span class="saved">未评价</span></div></article><article data-paper="https://pubmed.ncbi.nlm.nih.gov/43178608/" data-number="2"><div class="meta">#2 · AI×植物 · <span class="badge">已读全文</span></div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/43178608/" target="_blank" rel="noopener noreferrer">MAG-YOLO: a lightweight multi-attribute model for simultaneous grape grading and picking-point localization in the selective-harvesting robot.</a></h3><p>【原文非MAG-YOLO，实为葡萄BPNN成熟度预测】针对日光温室葡萄无损成熟度监测，提取白板背景图像RGB/HSI颜色特征并用双因子BPNN预测理化成熟度系数，三品种转色期判别准确率达76.0%–88.0%，优于单因子模型。</p><p class="takeaway"><strong>Key takeaway：</strong>针对不同果色发育轨迹的葡萄品种，先通过多指标理化变化标定真实成熟度，再分品种筛选少量互补颜色特征（双因子）往往比堆砌更多高相关颜色通道更有效。</p><details><summary>展开解读</summary><dl><dt>动机</dt><dd>传统田间破坏性理化采样耗时费力且人为误差大；现有视觉或光谱预测研究多针对大田作物及番茄、荔枝等其他果蔬，针对日光温室葡萄不同转色期果皮颜色与成熟度关系及特征组合的系统研究匮乏，缺乏统一可参考的预测方法。</dd><dt>方法</dt><dd>2018–2019年在沈阳农业大学日光温室采集醉金香、玫瑰香、香悦3个葡萄品种（花后4周至成熟），测定单粒重、纵横径、紧凑度、可溶性固形物和可滴定酸，基于归一化理化指标变化率定义成熟度系数Mc（0.1–1，以0.7界定转色成熟期起始）。图像在20×40 cm白板同平面背景下用Phenofix平台拍摄，经投影几何校正和Otsu阈值分割提取果穗ROI后计算RGB及HSI六维颜色特征均值；先按综合评价指数GPI选出各品种最优前3单因子，再以单、双、三因子作为BPNN（70样本训练，转色期每品种75穗验证）输入，输出预测Mc。</dd><dt>结论与证据</dt><dd>单因子模型对三品种成熟度预测的R²为0.36–0.65（P &lt; 0.05），最优单因子随品种不同而异（醉金香为R，R²=0.65；玫瑰香与香悦前3为H、G、I）。双因子BPNN较单因子显著提升（醉金香较单因子I提升约15.7%，玫瑰香与香悦的HI较I分别提升13.5%和13.9%），而三因子模型较最优双因子仅提升1.1%–1.4%却增加复杂度；全生育期最优双因子准确率在玫瑰香、醉金香、香悦上分别为77.0%、78.2%、78.0%。在转色成熟期（Mc=0.7–1）验证中，香悦判别准确率最高（88.0%），醉金香最低（76.0%，且在Mc=0.9时低估率达33.3%）。</dd><dt>局限</dt><dd>1）最关键的证据边界是所附原文与询问标题《MAG-YOLO...》完全不符，文中没有任何YOLO架构、果实分级、采摘点定位或采摘机器人的实验；2）数据仅来自单一温室的3个品种且依赖受控白板背景，缺乏开放自然光照、果穗遮挡及跨温室/跨地域泛化验证；3）模型仅为Otsu分割加全局颜色均值与70样本训练的浅层BPNN，未与现代深度学习视觉方法或光谱方法同集对比；4）原文内部存在多处数值与表述不一致（如3.3节选定醉金香最优双因子为GI而4/5节写作RG，3.2节与5节对分界周数及变化趋势描述前后矛盾，2.5节训练目标0.1–1.40亦未与Mc 0.1–1范围解释对齐）。</dd></dl></details><div><button type="button" data-vote="pick" aria-pressed="false">喜欢</button> <button type="button" data-vote="neutral" aria-pressed="false">无感</button> <button type="button" data-vote="exclude" aria-pressed="false">不喜欢</button> <span class="saved">未评价</span></div></article></section></main><script>
+(() => {
+  const day = document.querySelector('meta[name=radar-edition]').content;
+  const actions = {pick: '相关', neutral: '无感', exclude: '排除'};
+  const labels = {pick: '喜欢', neutral: '无感', exclude: '不喜欢'};
+  const output = document.querySelector('#feedback');
+  const status = document.querySelector('#feedback-status');
+  const panels = Array.from(document.querySelectorAll('article[data-paper]'));
+  const key = 'paper-radar:vote:v1:' + day;
+  let votes = Object.create(null);
+  try { Object.assign(votes, JSON.parse(localStorage.getItem(key) || '{}')); } catch (_) {}
+  const refresh = () => {
+    const buckets = {pick: [], neutral: [], exclude: []};
+    for (const panel of panels) {
+      const choice = votes[panel.dataset.paper];
+      panel.querySelectorAll('button[data-vote]').forEach(button => {
+        button.setAttribute('aria-pressed', String(choice === button.dataset.vote));
+      });
+      const label = Object.hasOwn(labels, choice) ? labels[choice] : '未评价';
+      panel.querySelector('.saved').textContent = label;
+      if (Object.hasOwn(buckets, choice)) buckets[choice].push(Number(panel.dataset.number));
+    }
+    output.value = Object.keys(actions).filter(a => buckets[a].length).map(a =>
+      actions[a] + ' ' + day + ' ' + buckets[a].sort((a,b) => a-b).join(' ')).join('\n');
+  };
+  document.addEventListener('click', event => {
+    const button = event.target.closest('button[data-vote]');
+    if (!button) return;
+    const paper = button.closest('article').dataset.paper;
+    const choice = button.dataset.vote;
+    if (votes[paper] === choice) delete votes[paper]; else votes[paper] = choice;
+    try {
+      localStorage.setItem(key, JSON.stringify(votes));
+      status.textContent = '已保存在当前浏览器。';
+    } catch (_) { status.textContent = '当前浏览器无法长期保存，请先复制反馈。'; }
+    refresh();
+  });
+  document.querySelector('#copy-votes').addEventListener('click', async () => {
+    if (!output.value) { status.textContent = '请先评价至少一篇。'; return; }
+    try {
+      await navigator.clipboard.writeText(output.value);
+      status.textContent = '已复制，粘贴到 Hermes 的 Telegram 对话即可。';
+    } catch (_) {
+      output.focus(); output.select();
+      status.textContent = '请手动复制选中的反馈。';
+    }
+  });
+  refresh();
+})();
+</script></body></html>
